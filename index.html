@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf9">
+  <meta name="description" content="دارا؛ مجموعه‌ای از فرش‌های دست‌باف ایرانی برای خانه‌های امروز">
+  <title>دارا | فرش دست‌باف ایرانی</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>ارسال رایگان در تهران · مشاوره‌ی انتخاب فرش</span>
+    <a href="#collection">دیدن مجموعه <span aria-hidden="true">←</span></a>
+  </div>
+
+  <header class="site-header">
+    <button class="icon-button mobile-menu" aria-label="باز کردن منو" id="menuToggle">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+    </button>
+    <a class="brand" href="#top" aria-label="دارا، صفحه اصلی">
+      <span class="brand-name">دارا</span>
+      <span class="brand-tagline">فرش دست‌باف ایرانی</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="منوی اصلی">
+      <a href="#collection">مجموعه‌ها</a>
+      <a href="#bestsellers">فروشگاه</a>
+      <a href="#story">داستان دارا</a>
+      <a href="#journal">راهنمای خرید</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-trigger" aria-label="جست‌وجو" id="searchToggle">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+      </button>
+      <a class="account-link" href="#newsletter">حساب کاربری</a>
+      <button class="bag-button" id="bagOpen" aria-label="باز کردن سبد خرید">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.3 12H5.3L4 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span>سبد خرید</span><span class="bag-count" id="bagCount">۰</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel" aria-hidden="true">
+    <label for="siteSearch">جست‌وجو در فرش‌ها</label>
+    <div class="search-field">
+      <input id="siteSearch" type="search" placeholder="نام شهر، طرح یا رنگ فرش" autocomplete="off">
+      <button id="searchSubmit" aria-label="جست‌وجو">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+      </button>
+    </div>
+    <span class="search-hint">پیشنهادها: قشقایی · ساروق · لاکی</span>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <img class="hero-image" src="assets/rug-photos/hero-reference.png" alt="فرش ایرانی در نشیمنی روشن و کلاسیک" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="hero-kicker"><span></span> دست‌بافته‌های منتخب ایران</p>
+        <h1 id="heroTitle">فرش ایرانی،<br><em>زیباییِ ماندگار</em></h1>
+        <p class="hero-description">نقش‌های اصیل، بافته‌شده برای خانه‌های امروز؛ هر فرش، تکه‌ای از هنر و زندگی ایرانی.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#bestsellers">دیدن فرش‌ها <span aria-hidden="true">←</span></a>
+          <a class="hero-text-link" href="#story">با دارا آشنا شوید</a>
+        </div>
+        <div class="hero-assurance"><span>✓</span> همراه با شناسنامه‌ی اصالت و ضمانت بازگشت</div>
+      </div>
+      <span class="hero-caption">چیدمان فرش در خانه‌ی امروز · تصویر نمونه</span>
+    </section>
+
+    <section class="trust-strip" aria-label="خدمات فروشگاه">
+      <div class="trust-item"><span class="trust-icon">✓</span><div><b>تضمین اصالت</b><small>شناسنامه برای هر فرش</small></div></div>
+      <div class="trust-item"><span class="trust-icon">↗</span><div><b>ارسال مطمئن</b><small>بسته‌بندی ویژه‌ی فرش</small></div></div>
+      <div class="trust-item"><span class="trust-icon">↺</span><div><b>۷ روز بازگشت</b><small>فرصت انتخاب با خیال راحت</small></div></div>
+      <div class="trust-item"><span class="trust-icon">⌕</span><div><b>مشاوره‌ی رایگان</b><small>برای انتخاب اندازه و رنگ</small></div></div>
+    </section>
+
+    <section class="collection-section section-shell" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">مجموعه‌ی دارا</p><h2>فرش مناسب خانه‌ات را پیدا کن</h2></div>
+        <a class="section-link" href="#bestsellers">مشاهده‌ی همه‌ی فرش‌ها <span>←</span></a>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card" href="#bestsellers" data-filter="کلاسیک">
+          <div class="collection-image"><img src="assets/rug-photos/sarough.jpg" alt="قالیچه‌ی دست‌باف ساروق با زمینه‌ی لاکی" loading="lazy"></div>
+          <div class="collection-copy"><div><h3>فرش کلاسیک</h3><span>نقش‌های ماندگار و اصیل</span></div><b aria-hidden="true">←</b></div>
+        </a>
+        <a class="collection-card" href="#bestsellers" data-filter="قشقایی">
+          <div class="collection-image"><img src="assets/rug-photos/qashqai-tree-of-life.jpg" alt="فرش قشقایی با نقش درخت زندگی" loading="lazy"></div>
+          <div class="collection-copy"><div><h3>قشقایی و عشایری</h3><span>رنگ‌های زنده و نقش‌های روایتگر</span></div><b aria-hidden="true">←</b></div>
+        </a>
+        <a class="collection-card" href="#bestsellers" data-filter="قالیچه">
+          <div class="collection-image"><img src="assets/rug-photos/qashqai-geometric.jpg" alt="قالیچه‌ی قشقایی با نقش هندسی" loading="lazy"></div>
+          <div class="collection-copy"><div><h3>قالیچه‌های خاص</h3><span>اندازه‌های کوچک، نقش‌های چشمگیر</span></div><b aria-hidden="true">←</b></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="products-section section-shell" id="bestsellers">
+      <div class="section-heading products-heading">
+        <div><p class="eyebrow">ویترین فروشگاه</p><h2>فرش‌های منتخب</h2></div>
+        <div class="product-filters" role="group" aria-label="فیلتر محصولات">
+          <button class="filter-chip active" data-filter="همه">همه</button>
+          <button class="filter-chip" data-filter="کلاسیک">کلاسیک</button>
+          <button class="filter-chip" data-filter="قشقایی">قشقایی</button>
+          <button class="filter-chip" data-filter="قالیچه">قالیچه</button>
+        </div>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+      <div class="products-footer"><span>برای دیدن جزئیات بیشتر، فرش موردنظرت را انتخاب کن.</span><a class="button button-outline" href="#collection">دیدن مجموعه‌ها <span>←</span></a></div>
+    </section>
+
+    <section class="story-section section-shell" id="story">
+      <div class="story-photo-wrap"><img src="assets/rug-photos/qashqai-story.jpg" alt="نقش‌های روایی روی فرش دست‌باف قشقایی" loading="lazy"><span class="photo-credit">تصویر نمونه از CarpetNRugs</span></div>
+      <div class="story-copy">
+        <p class="eyebrow">داستان دارا</p>
+        <h2>هنری که از خانه‌ای<br>به خانه‌ی دیگر می‌رسد</h2>
+        <p>دارا، ویترینی برای فرش‌هایی‌ست که با دست و حوصله بافته شده‌اند. از نقش‌های پرجزئیات شهری تا بافته‌های آزاد عشایری، هر انتخاب فرصتی‌ست برای آوردن هنر ایرانی به خانه.</p>
+        <a class="button button-primary" href="#journal">راهنمای انتخاب فرش <span>←</span></a>
+      </div>
+    </section>
+
+    <section class="journal-section section-shell" id="journal">
+      <div class="section-heading"><div><p class="eyebrow">راهنمای خرید</p><h2>انتخاب آگاهانه، خانه‌ی زیباتر</h2></div></div>
+      <div class="journal-grid">
+        <article class="journal-card"><div class="journal-image"><img src="assets/rug-photos/mashhad.jpg" alt="فرش دست‌باف ایرانی با طرح مرکزی" loading="lazy"><span>راهنمای خرید</span></div><div class="journal-meta"><span>انتخاب اندازه</span><span>برای خانه‌های مختلف</span></div><h3>برای هر فضای خانه چه اندازه فرشی مناسب است؟</h3></article>
+        <article class="journal-card"><div class="journal-image"><img src="assets/rug-photos/sirjan-medallion.jpg" alt="فرش دست‌باف سیرجان با ترنج‌های هندسی" loading="lazy"><span>شناخت فرش</span></div><div class="journal-meta"><span>نقش و رنگ</span><span>هماهنگی با دکوراسیون</span></div><h3>از لاکی تا سرمه‌ای؛ رنگ فرش چطور فضا را عوض می‌کند؟</h3></article>
+        <article class="journal-card"><div class="journal-image"><img src="assets/rug-photos/qashqai-navy.jpg" alt="فرش قشقایی با زمینه‌ی سرمه‌ای و ترنج مرکزی" loading="lazy"><span>نگهداری</span></div><div class="journal-meta"><span>مراقبت از فرش</span><span>روش‌های ساده</span></div><h3>چند نکته‌ی ساده برای نگهداری بهتر از فرش دست‌باف</h3></article>
+      </div>
+    </section>
+
+    <section class="newsletter-section" id="newsletter">
+      <div class="newsletter-copy"><p class="eyebrow">خبرهای تازه‌ی دارا</p><h2>تازه‌ترین مجموعه‌ها،<br>در خبرنامه‌ی شما</h2><p>برای دریافت خبرهای تازه، ایمیلتان را وارد کنید.</p></div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label for="newsletterEmail">نشانی ایمیل</label>
+        <div class="newsletter-input"><input type="email" id="newsletterEmail" placeholder="name@example.com" required><button type="submit">عضویت <span>←</span></button></div>
+        <span class="newsletter-result" id="newsletterResult" aria-live="polite">عضویت در خبرنامه‌ی دارا</span>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand-block"><a class="brand footer-brand" href="#top"><span class="brand-name">دارا</span><span class="brand-tagline">فرش دست‌باف ایرانی</span></a><p>فرش‌های منتخب ایران<br>برای خانه‌های امروز</p><div class="social-links"><a href="#newsletter" aria-label="اینستاگرام">ig</a><a href="#newsletter" aria-label="پینترست">p</a><a href="#newsletter" aria-label="تلگرام">tg</a></div></div>
+      <div class="footer-column"><h3>فروشگاه</h3><a href="#collection">فرش کلاسیک</a><a href="#collection">قشقایی و عشایری</a><a href="#collection">قالیچه‌های خاص</a><a href="#bestsellers">همه‌ی فرش‌ها</a></div>
+      <div class="footer-column"><h3>راهنمای خرید</h3><a href="#journal">انتخاب اندازه</a><a href="#journal">شناخت نقش و رنگ</a><a href="#journal">نگهداری از فرش</a><a href="#newsletter">ارسال و بازگشت</a></div>
+      <div class="footer-column footer-contact"><h3>پشتیبانی</h3><a href="tel:+982188880000">۰۲۱ ـ ۸۸۸۸ ۰۰۰۰</a><a href="mailto:hello@dara-rugs.example">hello@dara-rugs.example</a><span>شنبه تا پنج‌شنبه، ۱۰ تا ۱۹</span><span>تهران، ایران</span></div>
+    </div>
+    <div class="footer-bottom"><span>© دارا ۱۴۰۵</span><div><a href="#newsletter">حریم خصوصی</a><a href="#newsletter">قوانین خرید</a></div><span class="photo-source-note">منبع عکس‌های نمونه: <a href="https://carpetnrugs.com/" target="_blank" rel="noopener">CarpetNRugs</a></span><span class="payment-demo-note">نسخه‌ی نمایشی فروشگاه · پرداخت واقعی فعال نیست</span></div>
+  </footer>
+
+  <div class="drawer-scrim" id="drawerScrim"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="drawer-heading"><div><p class="eyebrow">خرید شما</p><h2 id="cartTitle">سبد خرید</h2></div><button class="close-button" id="bagClose" aria-label="بستن سبد">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>◌</span><p>سبد خرید شما خالی است.</p><a href="#bestsellers" id="emptyShopLink">مشاهده‌ی فرش‌ها <span>←</span></a></div>
+    <div class="cart-summary" id="cartSummary"><div><span>جمع سفارش</span><b id="cartTotal">۰ تومان</b></div><small>هزینه‌ی ارسال در مرحله‌ی بعد محاسبه می‌شود.</small><button class="button button-primary checkout-button" id="checkoutOpen">ادامه تا ثبت سفارش <span>←</span></button><span class="secure-note">پرداخت نمایشی و بدون تراکنش واقعی</span></div>
+  </aside>
+
+  <div class="modal-scrim" id="modalScrim"></div>
+  <section class="checkout-modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="close-button modal-close" id="modalClose" aria-label="بستن پنجره">×</button>
+    <div class="checkout-top"><span class="checkout-emblem">✓</span><p class="eyebrow">ثبت سفارش</p><h2 id="checkoutTitle">تکمیل خرید</h2><p>این فقط یک دمو برای نمایش مسیر خرید است؛ پرداخت واقعی انجام نمی‌شود.</p></div>
+    <div class="checkout-order" id="checkoutOrder"></div>
+    <form id="checkoutForm" class="checkout-form">
+      <label>نام و نام خانوادگی<input type="text" placeholder="مثلاً نازنین احمدی" required></label>
+      <label>شماره‌ی همراه<input type="tel" placeholder="۰۹۱۲ ۳۴۵ ۶۷۸۹" required></label>
+      <label>نشانی تحویل<input type="text" placeholder="استان، شهر، خیابان، پلاک" required></label>
+      <button class="button button-primary checkout-submit" type="submit">ثبت سفارش نمایشی <span>←</span></button>
+    </form>
+    <div class="checkout-success" id="checkoutSuccess" hidden><span>✓</span><h3>سفارش نمایشی ثبت شد</h3><p>مسیر خرید تا پایان در این دمو نمایش داده شد.</p><button class="button button-outline" id="successClose">بازگشت به فروشگاه</button></div>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
